@@ -1,4 +1,4 @@
-Eraser Fight uses the open-source work below. 3D models, textures and HDR lighting: Poly Haven (CC0). Flags: svg-country-flags (public domain).
+Eraser Fight uses the open-source work below. 3D models, textures and HDR lighting: Poly Haven (CC0). Flags: svg-country-flags and Wikimedia Commons (public domain).
 
 
 ==== three ====
